@@ -1,0 +1,21 @@
+{
+  "name": "Watch Dogs 2 Soundboard",
+  "short_name": "WD2 Soundboard",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "A soundboard for Watch Dogs 2 sounds.",
+  "icons": [
+    {
+      "src": "watch-dogs-2.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "loader.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
