@@ -1,7 +1,7 @@
 {
   "name": "Watch Dogs 2 Soundboard",
   "short_name": "WD2 Soundboard",
-  "start_url": "/",
+  "start_url": "/wd2-soundboard/",
   "display": "fullscreen",
   "background_color": "#000000",
   "theme_color": "#000000",
